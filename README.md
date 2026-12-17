@@ -1,47 +1,28 @@
-# cellEditExitSample
+# [Ignite UI for Angular 10.2 新機能] IgxGrid、IgxTreeGrid、IgxHierarchicalGridのonCellEditCancel イベント廃止とcellEditExit イベント追加
 
-This project was generated with [Ignite UI CLI](https://github.com/IgniteUI/igniteui-cli) version 6.0.0.
+IgxGrid、IgxTreeGrid、IgxHierarchicalGrid で、行編集の終了時に `cellEditExit` イベントを受け取るサンプルです。
 
-## Development server
+旧版の `onCellEditCancel` イベントは廃止され、セルの編集を終了したときに発生する `cellEditExit` イベントが追加されました。
+このサンプルでは、3 種類のグリッドそれぞれの `cellEditExit` イベントを購読し、発生するたびにコンソールへログを出して、画面上の発生回数を増やします。
 
-Run `ig start` to build the application, start a web server and open the application in the default browser. Then navigate to `http://localhost:4200/`. Default serving port can be configured in `ignite-ui-cli.json` via `defaultPort` property.
+詳しい解説は、KB 記事「[[Ignite UI for Angular 10.2 新機能] IgxGrid、IgxTreeGrid、IgxHierarchicalGridのonCellEditCancel イベント廃止とcellEditExit イベント追加](https://kb.jp.infragistics.com/?p=4557)」を参照してください。
 
-## Build
+## ポイント
 
-Run `ig build` to build the application into an output directory.
+- [src/app/grid-sample/grid-sample.html](src/app/grid-sample/grid-sample.html): 行編集を有効にした IgxGrid に、`(cellEditExit)` を設定しています。
+- [src/app/tree-grid-sample/tree-grid-sample.html](src/app/tree-grid-sample/tree-grid-sample.html): IgxTreeGrid に `(cellEditExit)` を設定しています。
+- [src/app/hierarchical-grid-sample/hierarchical-grid-sample.html](src/app/hierarchical-grid-sample/hierarchical-grid-sample.html): IgxHierarchicalGrid に `(cellEditExit)` を設定しています。
+- [src/app/app.routes.ts](src/app/app.routes.ts): 3 種類のグリッドのページを、ルートに割り当てています。
 
-## Step by step mode
+## 実行方法
 
-If you want to get a guided experience through the available options, you can initialize the step by step mode that will help you to create and setup your new application, as well as update project previously created with the Ignite UI CLI. To start the guide, simply run the `ig` command.
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-## List templates
+```powershell
+npm ci
+npm run dev
+```
 
-The `ig list` lists all available templates. When you run the command within a project folder it will list all available templates, even if you have provided different ones.
+## ライセンス
 
-## Adding components
-
-Add a new component or template to the project passing component ID and choosing a name.
-
-`ig add <component/template> <component_name>`
-
-The ID matches either a component ("grid", "combo", etc) or a predefined template. Predefined templates can provide either multiple components or fulfilling a specific use case like "form-validation", "master-detail" and so on.
-
-## Running unit tests
-
-Run `ig test` to execute the unit tests via [Karma](https://karma-runner.github.io). Runs all `.spec.ts` files under `./src` folder.
-
-## Running end-to-end tests
-
-Run `ig test --e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/). Runs all `.e2e-spec.ts` files under `e2e` folder.
-
-## Help
-
-`ig help` lists the available commands and provides a brief description of what they do.
-
-### Further help
-
-To get more help on the IgniteUI CLI go check out the [IgniteUI CLI Wiki](https://github.com/IgniteUI/igniteui-cli/wiki).
-
-## Angular CLI compatibility
-You can run all of the supported Angular CLI commands. More details at [Angular CLI](https://github.com/angular/angular-cli).
-
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。

@@ -1,0 +1,13 @@
+<p>自動生成した列を持つ igx-grid です。行編集を終了すると cellEditExit イベントが発生します (発生回数: {{ exitCount() }})。</p>
+<igx-grid
+  [data]="localData"
+  [autoGenerate]="true"
+  (cellEditExit)="editExit()"
+  (columnInit)="columnInit($event)"
+  width="960px"
+  height="550px"
+  primaryKey="EmployeeID"
+  [rowEditable]="true"
+>
+  <igx-paginator></igx-paginator>
+</igx-grid>

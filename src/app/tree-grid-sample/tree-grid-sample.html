@@ -1,0 +1,15 @@
+<p>行編集が可能な igx-tree-grid です。行編集を終了すると cellEditExit イベントが発生します (発生回数: {{ exitCount() }})。</p>
+<igx-tree-grid
+  [data]="localData"
+  primaryKey="ID"
+  childDataKey="Employees"
+  width="990px"
+  height="700px"
+  (cellEditExit)="editExit()"
+  [rowEditable]="true"
+>
+  <igx-column field="Name" dataType="string" [minWidth]="'200px'" width="500px"></igx-column>
+  <igx-column field="Location" dataType="string"></igx-column>
+  <igx-column field="HireDate" header="Hire Date" dataType="date" [minWidth]="'100px'"></igx-column>
+  <igx-column field="Age" dataType="number" [minWidth]="'100px'"></igx-column>
+</igx-tree-grid>
